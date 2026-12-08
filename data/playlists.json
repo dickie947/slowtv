@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:14:15.169Z",
+ "generated": "2026-12-08T16:53:40.669Z",
  "start": [
   {
    "id": "nQlR-TWNsR4",
@@ -138,7 +138,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:01.043Z"
+   "fetched": "2026-12-08T16:53:28.227Z"
   },
   "PL1C4B9B13E1EAC364": {
    "title": "Engine Components and Features",
@@ -235,7 +235,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:02.147Z"
+   "fetched": "2026-12-08T16:53:29.242Z"
   },
   "PL30C950600B683799": {
    "title": "Engines",
@@ -482,7 +482,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:03.350Z"
+   "fetched": "2026-12-08T16:53:30.342Z"
   },
   "PL08CEA57427415959": {
    "title": "Turbochargers and Superchargers - Forced Induction",
@@ -639,7 +639,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:04.454Z"
+   "fetched": "2026-12-08T16:53:31.435Z"
   },
   "PL7B5B6479699EB204": {
    "title": "Transmissions, Clutches, and Torque Converters",
@@ -808,7 +808,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:05.626Z"
+   "fetched": "2026-12-08T16:53:32.534Z"
   },
   "PLF4308E6ED64AEE88": {
    "title": "Drivetrain",
@@ -899,7 +899,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:06.708Z"
+   "fetched": "2026-12-08T16:53:33.573Z"
   },
   "PLB85E2FB44D430CDE": {
    "title": "Brakes, Safety, and Control Systems",
@@ -996,7 +996,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:07.763Z"
+   "fetched": "2026-12-08T16:53:34.603Z"
   },
   "PLAC8F7A33D3F85C1E": {
    "title": "Formula 1",
@@ -1111,7 +1111,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:08.819Z"
+   "fetched": "2026-12-08T16:53:35.683Z"
   },
   "PL2ir4svMoaYim-RSNWEh-aIfdcM6plSly": {
    "title": "Differentials",
@@ -1190,7 +1190,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:09.903Z"
+   "fetched": "2026-12-08T16:53:36.675Z"
   },
   "PL2ir4svMoaYhu36bYSFHLstK7EFcSrO-k": {
    "title": "Vehicle Dynamics, Tires, & Aerodynamics",
@@ -1329,7 +1329,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-07T17:14:11.016Z"
+   "fetched": "2026-12-08T16:53:37.724Z"
   }
  },
  "drips": {
@@ -2010,7 +2010,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-07T17:14:13.296Z",
+   "fetched": "2026-12-08T16:53:39.742Z",
    "extra": [
     {
      "id": "F3EILxCkm4U",
@@ -2530,7 +2530,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-07T17:14:15.168Z"
+   "fetched": "2026-12-08T16:53:40.669Z"
   }
  }
 }
