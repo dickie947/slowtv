@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:53:40.669Z",
+ "generated": "2026-12-09T19:06:36.084Z",
  "start": [
   {
    "id": "nQlR-TWNsR4",
@@ -138,7 +138,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:28.227Z"
+   "fetched": "2026-12-09T19:06:22.580Z"
   },
   "PL1C4B9B13E1EAC364": {
    "title": "Engine Components and Features",
@@ -235,7 +235,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:29.242Z"
+   "fetched": "2026-12-09T19:06:23.630Z"
   },
   "PL30C950600B683799": {
    "title": "Engines",
@@ -482,7 +482,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:30.342Z"
+   "fetched": "2026-12-09T19:06:24.824Z"
   },
   "PL08CEA57427415959": {
    "title": "Turbochargers and Superchargers - Forced Induction",
@@ -639,7 +639,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:31.435Z"
+   "fetched": "2026-12-09T19:06:25.943Z"
   },
   "PL7B5B6479699EB204": {
    "title": "Transmissions, Clutches, and Torque Converters",
@@ -808,7 +808,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:32.534Z"
+   "fetched": "2026-12-09T19:06:27.146Z"
   },
   "PLF4308E6ED64AEE88": {
    "title": "Drivetrain",
@@ -899,7 +899,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:33.573Z"
+   "fetched": "2026-12-09T19:06:28.216Z"
   },
   "PLB85E2FB44D430CDE": {
    "title": "Brakes, Safety, and Control Systems",
@@ -996,7 +996,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:34.603Z"
+   "fetched": "2026-12-09T19:06:29.261Z"
   },
   "PLAC8F7A33D3F85C1E": {
    "title": "Formula 1",
@@ -1111,7 +1111,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:35.683Z"
+   "fetched": "2026-12-09T19:06:30.339Z"
   },
   "PL2ir4svMoaYim-RSNWEh-aIfdcM6plSly": {
    "title": "Differentials",
@@ -1190,7 +1190,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:36.675Z"
+   "fetched": "2026-12-09T19:06:31.400Z"
   },
   "PL2ir4svMoaYhu36bYSFHLstK7EFcSrO-k": {
    "title": "Vehicle Dynamics, Tires, & Aerodynamics",
@@ -1329,13 +1329,13 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-08T16:53:37.724Z"
+   "fetched": "2026-12-09T19:06:32.522Z"
   }
  },
  "drips": {
   "innovation": {
    "title": "Videos",
-   "total": 158,
+   "total": 159,
    "items": [
     {
      "id": "JViOfYhClyY",
@@ -2008,9 +2008,15 @@
      "t": "How to Improve Your Problem Solving Skills",
      "d": 1528,
      "ok": true
+    },
+    {
+     "id": "JSQ9p6uzW2c",
+     "t": "5 Logical Reasoning Mistakes That Kill Good Ideas",
+     "d": 1251,
+     "ok": true
     }
    ],
-   "fetched": "2026-12-08T16:53:39.742Z",
+   "fetched": "2026-12-09T19:06:34.835Z",
    "extra": [
     {
      "id": "F3EILxCkm4U",
@@ -2530,7 +2536,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-08T16:53:40.669Z"
+   "fetched": "2026-12-09T19:06:36.084Z"
   }
  }
 }
