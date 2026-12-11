@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:00:10.566Z",
+ "generated": "2026-12-11T22:06:56.989Z",
  "start": [
   {
    "id": "nQlR-TWNsR4",
@@ -138,7 +138,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T20:59:57.847Z"
+   "fetched": "2026-12-11T22:06:42.434Z"
   },
   "PL1C4B9B13E1EAC364": {
    "title": "Engine Components and Features",
@@ -235,7 +235,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T20:59:58.906Z"
+   "fetched": "2026-12-11T22:06:43.512Z"
   },
   "PL30C950600B683799": {
    "title": "Engines",
@@ -482,7 +482,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:00.035Z"
+   "fetched": "2026-12-11T22:06:44.667Z"
   },
   "PL08CEA57427415959": {
    "title": "Turbochargers and Superchargers - Forced Induction",
@@ -639,7 +639,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:01.108Z"
+   "fetched": "2026-12-11T22:06:45.786Z"
   },
   "PL7B5B6479699EB204": {
    "title": "Transmissions, Clutches, and Torque Converters",
@@ -808,7 +808,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:02.192Z"
+   "fetched": "2026-12-11T22:06:46.888Z"
   },
   "PLF4308E6ED64AEE88": {
    "title": "Drivetrain",
@@ -899,7 +899,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:03.218Z"
+   "fetched": "2026-12-11T22:06:47.946Z"
   },
   "PLB85E2FB44D430CDE": {
    "title": "Brakes, Safety, and Control Systems",
@@ -996,7 +996,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:04.250Z"
+   "fetched": "2026-12-11T22:06:49.029Z"
   },
   "PLAC8F7A33D3F85C1E": {
    "title": "Formula 1",
@@ -1111,7 +1111,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:05.351Z"
+   "fetched": "2026-12-11T22:06:50.109Z"
   },
   "PL2ir4svMoaYim-RSNWEh-aIfdcM6plSly": {
    "title": "Differentials",
@@ -1190,7 +1190,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:06.362Z"
+   "fetched": "2026-12-11T22:06:51.197Z"
   },
   "PL2ir4svMoaYhu36bYSFHLstK7EFcSrO-k": {
    "title": "Vehicle Dynamics, Tires, & Aerodynamics",
@@ -1329,7 +1329,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-10T21:00:07.404Z"
+   "fetched": "2026-12-11T22:06:52.285Z"
   }
  },
  "drips": {
@@ -1339,14 +1339,14 @@
    "items": [
     {
      "id": "JViOfYhClyY",
-     "t": "7 Innovations Accelerating The Technological Singularity",
-     "d": 783,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "JOFrjc6u47U",
-     "t": "How to Improve Your Critical Thinking Skills",
-     "d": 1261,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1357,44 +1357,44 @@
     },
     {
      "id": "ujq23XzB2LA",
-     "t": "Handling Rejection of Your Idea",
-     "d": 695,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "Pfq-ZYhIdDo",
-     "t": "Change How You Think! From Mundane to Creative",
-     "d": 1051,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "J-bYRZum1oU",
-     "t": "STOP Performing Innovation Theater",
-     "d": 1711,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "ohPVk5tgSVA",
-     "t": "Innovation by Acquisition",
-     "d": 1914,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "iVP2YNTuP90",
-     "t": "5 Steps to Overcoming Creative Block",
-     "d": 1136,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "OOq3SJkP5lw",
-     "t": "Mastering Creative Thinking Skills",
-     "d": 682,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "1meEhB6HLWc",
-     "t": "Mastering Divergent Thinking Skills",
-     "d": 1385,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1405,14 +1405,14 @@
     },
     {
      "id": "behoTy5KgGQ",
-     "t": "Mastering Aesthetic Thinking Skills",
-     "d": 2217,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "2KQEBMkP-Wk",
-     "t": "Mastering Systems Thinking Skills",
-     "d": 1789,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1429,8 +1429,8 @@
     },
     {
      "id": "uonh7-eDGu4",
-     "t": "Innovation Career Path",
-     "d": 1624,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1441,8 +1441,8 @@
     },
     {
      "id": "2jLTLfI27iI",
-     "t": "Worst Career Advice I’ve Ever Received",
-     "d": 963,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1453,38 +1453,38 @@
     },
     {
      "id": "xCrUzM5yP3Q",
-     "t": "Time Away Can Make You More Creative",
-     "d": 677,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "q1pakU_8U0E",
-     "t": "How to Build Your Own Innovation Studio - Intro",
-     "d": 814,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "8wtR4NQ9KK8",
-     "t": "Innovation Studio vs Innovation Lab. What's the Difference?",
-     "d": 593,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "0DsvDFhHtEY",
-     "t": "Mastering the Role of Chief Innovation Officer (CINO, CIO)",
-     "d": 1139,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "6fH4iDpjodc",
-     "t": "How Innovators Think: Key Traits Revealed",
-     "d": 911,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "c3W5tHi1FUA",
-     "t": "Building Innovation Confidence: Tips and Tricks",
-     "d": 1152,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1495,8 +1495,8 @@
     },
     {
      "id": "9WsE2ASi9r0",
-     "t": "Innovation Partnerships - How to make them work",
-     "d": 2108,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1519,8 +1519,8 @@
     },
     {
      "id": "LSu6YWZmEcQ",
-     "t": "Einstein's Secret to Innovation",
-     "d": 1154,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1549,8 +1549,8 @@
     },
     {
      "id": "zGYcvWiIaDU",
-     "t": "Killer Questions Cards Wide",
-     "d": 37,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1561,8 +1561,8 @@
     },
     {
      "id": "9UyxcoO0z1s",
-     "t": "🔬 The Experimenter Mindset: How to Learn From Every Failure",
-     "d": 1240,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1579,20 +1579,20 @@
     },
     {
      "id": "fhKNyQJKmFU",
-     "t": "Groupthink - How it Kills Companies!",
-     "d": 2532,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "I8Co2s0kfxY",
-     "t": "Consume Less to Create More: Unlock Your Authentic Creativity",
-     "d": 717,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "KCfggQWmblo",
-     "t": "Google's Failed Innovation Strategy",
-     "d": 1203,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1603,8 +1603,8 @@
     },
     {
      "id": "73pcZPOHLX8",
-     "t": "Building My Innovation Studio - Part 2",
-     "d": 1015,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1675,20 +1675,20 @@
     },
     {
      "id": "cDGSSOYmyGM",
-     "t": "5 Daily Exercises to Think More Creatively Than AI",
-     "d": 1392,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "H9X6XQKqq9U",
-     "t": "Creative Thinking Exercises: 10-Minute Daily Brain Workout to Boost Innovation",
-     "d": 1731,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "vmZSaEYrWNU",
-     "t": "The AI Creativity Multiplier: 5 Steps to Amplify Your Innovative Thinking (2025)",
-     "d": 2004,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1705,8 +1705,8 @@
     },
     {
      "id": "5XCx36AUANY",
-     "t": "The 'Stupid Ideas' That Made Billions: Hidden Pattern Revealed",
-     "d": 873,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1747,8 +1747,8 @@
     },
     {
      "id": "KWOO9pIbADU",
-     "t": "5 Questions to Spot Breakthrough Innovations Before They Happen",
-     "d": 1795,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1759,8 +1759,8 @@
     },
     {
      "id": "3pdyE8I7pXs",
-     "t": "How to Get Smarter by Arguing with People Who Disagree with You",
-     "d": 2323,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1771,14 +1771,14 @@
     },
     {
      "id": "KgUYcpR5H6Y",
-     "t": "How to Build Innovation Thinking Skills Through Daily Journaling",
-     "d": 1298,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "DPWpZEhSB3c",
-     "t": "Why Thinking Skills Matter Now More than Ever",
-     "d": 1115,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1801,8 +1801,8 @@
     },
     {
      "id": "dMr8DZ7Wyjg",
-     "t": "How To Master Thinking In Bets",
-     "d": 1376,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1813,8 +1813,8 @@
     },
     {
      "id": "neWSDaryhTo",
-     "t": "The Clock Is Screaming (and My Grandson Is Listening)",
-     "d": 688,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1831,20 +1831,20 @@
     },
     {
      "id": "e4rghbLaNUY",
-     "t": "I Didn't Expect This to Work",
-     "d": 275,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "Z3xLyH1BLWU",
-     "t": "CES 2026 - Battle of AI Robots",
-     "d": 695,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "dwY-lSaXUVk",
-     "t": "Mindjacking — When Your Opinions Aren't Yours",
-     "d": 845,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1861,8 +1861,8 @@
     },
     {
      "id": "NDEheQLLeMg",
-     "t": "How to Make Better Decisions Under Pressure",
-     "d": 1006,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1873,8 +1873,8 @@
     },
     {
      "id": "CfQ0F_ifOmU",
-     "t": "How to Quit Defending Decisions You Know are Wrong",
-     "d": 949,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1891,8 +1891,8 @@
     },
     {
      "id": "t1qgg6FU3Dw",
-     "t": "The Innovation Metric Bill Hewlett and Dave Packard Used",
-     "d": 1197,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1915,8 +1915,8 @@
     },
     {
      "id": "Ed-dhw52CI8",
-     "t": "How to Overcome Expert Bias",
-     "d": 908,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1927,8 +1927,8 @@
     },
     {
      "id": "IJLBUvEOGHY",
-     "t": "How to Improve Your Inversion Thinking Skills",
-     "d": 942,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1951,14 +1951,14 @@
     },
     {
      "id": "m6QoPu2ltSo",
-     "t": "What Half of 13 Reveals About Your Thinking",
-     "d": 312,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
      "id": "J9NPQDFp8Z0",
-     "t": "How One Word Steers Your Answer",
-     "d": 843,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -1969,8 +1969,8 @@
     },
     {
      "id": "EKrI58yi_FI",
-     "t": "How to Improve Your Abductive Reasoning Skills: The Sherlock Holmes Method",
-     "d": 1123,
+     "t": "",
+     "d": null,
      "ok": true
     },
     {
@@ -2016,7 +2016,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-10T21:00:09.411Z",
+   "fetched": "2026-12-11T22:06:55.283Z",
    "extra": [
     {
      "id": "F3EILxCkm4U",
@@ -2536,7 +2536,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-10T21:00:10.565Z"
+   "fetched": "2026-12-11T22:06:56.989Z"
   }
  }
 }
