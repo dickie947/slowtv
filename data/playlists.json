@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T20:52:40.123Z",
+ "generated": "2026-12-13T20:03:51.981Z",
  "start": [
   {
    "id": "nQlR-TWNsR4",
@@ -138,7 +138,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:26.796Z"
+   "fetched": "2026-12-13T20:03:38.600Z"
   },
   "PL1C4B9B13E1EAC364": {
    "title": "Engine Components and Features",
@@ -235,7 +235,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:27.820Z"
+   "fetched": "2026-12-13T20:03:39.818Z"
   },
   "PL30C950600B683799": {
    "title": "Engines",
@@ -482,7 +482,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:28.965Z"
+   "fetched": "2026-12-13T20:03:41.012Z"
   },
   "PL08CEA57427415959": {
    "title": "Turbochargers and Superchargers - Forced Induction",
@@ -639,7 +639,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:30.058Z"
+   "fetched": "2026-12-13T20:03:42.056Z"
   },
   "PL7B5B6479699EB204": {
    "title": "Transmissions, Clutches, and Torque Converters",
@@ -899,7 +899,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:32.248Z"
+   "fetched": "2026-12-13T20:03:44.282Z"
   },
   "PLB85E2FB44D430CDE": {
    "title": "Brakes, Safety, and Control Systems",
@@ -996,7 +996,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:33.284Z"
+   "fetched": "2026-12-13T20:03:45.296Z"
   },
   "PLAC8F7A33D3F85C1E": {
    "title": "Formula 1",
@@ -1111,7 +1111,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:34.730Z"
+   "fetched": "2026-12-13T20:03:46.365Z"
   },
   "PL2ir4svMoaYim-RSNWEh-aIfdcM6plSly": {
    "title": "Differentials",
@@ -1190,7 +1190,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:35.786Z"
+   "fetched": "2026-12-13T20:03:47.671Z"
   },
   "PL2ir4svMoaYhu36bYSFHLstK7EFcSrO-k": {
    "title": "Vehicle Dynamics, Tires, & Aerodynamics",
@@ -1329,7 +1329,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-12T20:52:36.884Z"
+   "fetched": "2026-12-13T20:03:48.746Z"
   }
  },
  "drips": {
@@ -2016,7 +2016,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-12T20:52:38.859Z",
+   "fetched": "2026-12-13T20:03:50.630Z",
    "extra": [
     {
      "id": "F3EILxCkm4U",
@@ -2536,7 +2536,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-12T20:52:40.122Z"
+   "fetched": "2026-12-13T20:03:51.981Z"
   }
  }
 }
