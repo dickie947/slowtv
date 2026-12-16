@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:55:45.422Z",
+ "generated": "2026-12-16T01:22:14.647Z",
  "start": [
   {
    "id": "nQlR-TWNsR4",
@@ -138,7 +138,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:32.511Z"
+   "fetched": "2026-12-16T01:22:01.656Z"
   },
   "PL1C4B9B13E1EAC364": {
    "title": "Engine Components and Features",
@@ -235,7 +235,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:33.568Z"
+   "fetched": "2026-12-16T01:22:02.719Z"
   },
   "PL30C950600B683799": {
    "title": "Engines",
@@ -482,7 +482,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:34.684Z"
+   "fetched": "2026-12-16T01:22:03.874Z"
   },
   "PL08CEA57427415959": {
    "title": "Turbochargers and Superchargers - Forced Induction",
@@ -639,7 +639,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:35.754Z"
+   "fetched": "2026-12-16T01:22:04.974Z"
   },
   "PL7B5B6479699EB204": {
    "title": "Transmissions, Clutches, and Torque Converters",
@@ -808,7 +808,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:36.877Z"
+   "fetched": "2026-12-16T01:22:06.057Z"
   },
   "PLF4308E6ED64AEE88": {
    "title": "Drivetrain",
@@ -899,7 +899,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:38.088Z"
+   "fetched": "2026-12-16T01:22:07.108Z"
   },
   "PLB85E2FB44D430CDE": {
    "title": "Brakes, Safety, and Control Systems",
@@ -996,7 +996,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:39.101Z"
+   "fetched": "2026-12-16T01:22:08.201Z"
   },
   "PLAC8F7A33D3F85C1E": {
    "title": "Formula 1",
@@ -1111,7 +1111,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:40.179Z"
+   "fetched": "2026-12-16T01:22:09.274Z"
   },
   "PL2ir4svMoaYim-RSNWEh-aIfdcM6plSly": {
    "title": "Differentials",
@@ -1190,7 +1190,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:41.182Z"
+   "fetched": "2026-12-16T01:22:10.333Z"
   },
   "PL2ir4svMoaYhu36bYSFHLstK7EFcSrO-k": {
    "title": "Vehicle Dynamics, Tires, & Aerodynamics",
@@ -1329,7 +1329,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-14T22:55:42.197Z"
+   "fetched": "2026-12-16T01:22:11.422Z"
   }
  },
  "drips": {
@@ -2016,7 +2016,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-14T22:55:44.227Z",
+   "fetched": "2026-12-16T01:22:13.478Z",
    "extra": [
     {
      "id": "F3EILxCkm4U",
@@ -2029,7 +2029,7 @@
   },
   "driving": {
    "title": "Advanced Driving Videos",
-   "total": 83,
+   "total": 84,
    "items": [
     {
      "id": "IZw7ZnxWKjs",
@@ -2534,9 +2534,15 @@
      "t": "Where Have I Been?!",
      "d": 801,
      "ok": true
+    },
+    {
+     "id": "JDE__cgC_eE",
+     "t": "How to Deal With Tightening Corners",
+     "d": 934,
+     "ok": true
     }
    ],
-   "fetched": "2026-12-14T22:55:45.422Z"
+   "fetched": "2026-12-16T01:22:14.646Z"
   }
  }
 }
