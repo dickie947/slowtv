@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:06:30.685Z",
+ "generated": "2026-12-17T11:46:58.497Z",
  "start": [
   {
    "id": "nQlR-TWNsR4",
@@ -138,7 +138,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:14.990Z"
+   "fetched": "2026-12-17T11:46:45.731Z"
   },
   "PL1C4B9B13E1EAC364": {
    "title": "Engine Components and Features",
@@ -235,7 +235,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:16.113Z"
+   "fetched": "2026-12-17T11:46:46.769Z"
   },
   "PL30C950600B683799": {
    "title": "Engines",
@@ -482,7 +482,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:17.361Z"
+   "fetched": "2026-12-17T11:46:47.883Z"
   },
   "PL08CEA57427415959": {
    "title": "Turbochargers and Superchargers - Forced Induction",
@@ -639,7 +639,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:18.482Z"
+   "fetched": "2026-12-17T11:46:48.930Z"
   },
   "PL7B5B6479699EB204": {
    "title": "Transmissions, Clutches, and Torque Converters",
@@ -808,7 +808,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:19.605Z"
+   "fetched": "2026-12-17T11:46:49.996Z"
   },
   "PLF4308E6ED64AEE88": {
    "title": "Drivetrain",
@@ -899,7 +899,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:20.690Z"
+   "fetched": "2026-12-17T11:46:51.044Z"
   },
   "PLB85E2FB44D430CDE": {
    "title": "Brakes, Safety, and Control Systems",
@@ -996,7 +996,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:21.777Z"
+   "fetched": "2026-12-17T11:46:52.112Z"
   },
   "PLAC8F7A33D3F85C1E": {
    "title": "Formula 1",
@@ -1111,7 +1111,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:22.952Z"
+   "fetched": "2026-12-17T11:46:53.183Z"
   },
   "PL2ir4svMoaYim-RSNWEh-aIfdcM6plSly": {
    "title": "Differentials",
@@ -1190,7 +1190,7 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:24.113Z"
+   "fetched": "2026-12-17T11:46:54.181Z"
   },
   "PL2ir4svMoaYhu36bYSFHLstK7EFcSrO-k": {
    "title": "Vehicle Dynamics, Tires, & Aerodynamics",
@@ -1329,13 +1329,13 @@
     }
    ],
    "source": "page",
-   "fetched": "2026-12-16T16:06:25.298Z"
+   "fetched": "2026-12-17T11:46:55.239Z"
   }
  },
  "drips": {
   "innovation": {
-   "title": "Uploads from Phil McKinney",
-   "total": 318,
+   "title": "Videos",
+   "total": 159,
    "items": [
     {
      "id": "JViOfYhClyY",
@@ -1398,12 +1398,6 @@
      "ok": true
     },
     {
-     "id": "IQL8OWT7KDo",
-     "t": "Unlocking Creative Thinking #innovation #creativethinking",
-     "d": 22,
-     "ok": true
-    },
-    {
      "id": "TW_Rra3phAw",
      "t": "Mastering Convergent Thinking Skills",
      "d": 1212,
@@ -1416,21 +1410,9 @@
      "ok": true
     },
     {
-     "id": "QoxioD9XNdE",
-     "t": "Aesthetic Thinking  #creativethinking #innovation",
-     "d": 21,
-     "ok": true
-    },
-    {
      "id": "2KQEBMkP-Wk",
      "t": "Mastering Systems Thinking Skills",
      "d": 1789,
-     "ok": true
-    },
-    {
-     "id": "91xgvDF8ZPc",
-     "t": "Systems Thinking #innovation #creativethinking",
-     "d": 17,
      "ok": true
     },
     {
@@ -1458,12 +1440,6 @@
      "ok": true
     },
     {
-     "id": "syRPioYqC4I",
-     "t": "Majority of Jobs in 2030 Have Not Yet Been Invented #news #job  #careerdevelopment #training #skills",
-     "d": 17,
-     "ok": true
-    },
-    {
      "id": "2jLTLfI27iI",
      "t": "Worst Career Advice I’ve Ever Received",
      "d": 963,
@@ -1485,12 +1461,6 @@
      "id": "q1pakU_8U0E",
      "t": "How to Build Your Own Innovation Studio - Intro",
      "d": 814,
-     "ok": true
-    },
-    {
-     "id": "hBpd9vVY4Fs",
-     "t": "Passionate about your career? #careeradvice  #careerguidance #creativity #podcast #news #facts",
-     "d": 16,
      "ok": true
     },
     {
@@ -1524,51 +1494,9 @@
      "ok": true
     },
     {
-     "id": "kzhDMoGiu3g",
-     "t": "Space To Create/Innovate  #podcast #innovator #studio #creative",
-     "d": 34,
-     "ok": true
-    },
-    {
-     "id": "wt7nXJvsbus",
-     "t": "Partner with an Innovation Studio 🚀",
-     "d": 57,
-     "ok": true
-    },
-    {
-     "id": "qGMnC_O-AnY",
-     "t": "Streaming Revolution: The Rise of Netflix 📺✨ #innovator #podcast #design #broadband #stream",
-     "d": 51,
-     "ok": true
-    },
-    {
-     "id": "rLRIuZA_Ey0",
-     "t": "Unlocking Innovation  - How Art Fong Revolutionized HP #hp #innovation #success #career #inventions",
-     "d": 25,
-     "ok": true
-    },
-    {
-     "id": "kAZuGHfzoVg",
-     "t": "Curiosity Drives Innovation  Steve Jobs' Insight #designmethodology #innovator #leadership #thinking",
-     "d": 50,
-     "ok": true
-    },
-    {
-     "id": "pP0k2MIAhjE",
-     "t": "Unlocking the Innovator Mindset for Unprecedented Growth #innovator #mindset #growth #growthhacking",
-     "d": 37,
-     "ok": true
-    },
-    {
      "id": "9WsE2ASi9r0",
      "t": "Innovation Partnerships - How to make them work",
      "d": 2108,
-     "ok": true
-    },
-    {
-     "id": "xeXKI7ScaAg",
-     "t": "Thank a Teacher  The Power of Encouragement #teacher #encouragement #inspiration",
-     "d": 29,
      "ok": true
     },
     {
@@ -1578,45 +1506,9 @@
      "ok": true
     },
     {
-     "id": "bYngnvJb_dQ",
-     "t": "Conquer Mental Weakness  Overcome Self Doubt and Succeed! #innovation #success #career",
-     "d": 33,
-     "ok": true
-    },
-    {
-     "id": "QtpWWzOAyD0",
-     "t": "Building Resilience  Lessons from Boy Scouts' Fails",
-     "d": 36,
-     "ok": true
-    },
-    {
      "id": "mQwwrtRFOhA",
      "t": "Thinking About Your Thinking Process - Metacognition",
      "d": 931,
-     "ok": true
-    },
-    {
-     "id": "wBvd4pZFvCw",
-     "t": "Unlock Your Mind  Master Metacognitive Journaling Today! #think #career #skills #journaling",
-     "d": 41,
-     "ok": true
-    },
-    {
-     "id": "oAMkX4sBwHc",
-     "t": "Build Mental Strength  3 Steps to Success! #think #career #success",
-     "d": 35,
-     "ok": true
-    },
-    {
-     "id": "BvYD02bjYcw",
-     "t": "Conquer Imposter Syndrome  Share Your Journey!",
-     "d": 30,
-     "ok": true
-    },
-    {
-     "id": "xu1YtHjzk90",
-     "t": "Master Your Mind  Visualize Success with Mental Rehearsal!",
-     "d": 26,
      "ok": true
     },
     {
@@ -1626,51 +1518,9 @@
      "ok": true
     },
     {
-     "id": "bF82FQMzZGw",
-     "t": "Unlock Success: The Power of Critical Thinking! #thinkingprocess #career #success #business",
-     "d": 55,
-     "ok": true
-    },
-    {
-     "id": "yY4_GUrIpAI",
-     "t": "Embracing Failure  The Key to Unleashing Innovation #fail #innovation #success",
-     "d": 36,
-     "ok": true
-    },
-    {
-     "id": "BI6aKmZQ62I",
-     "t": "The POWER of Good Questions",
-     "d": 45,
-     "ok": true
-    },
-    {
      "id": "LSu6YWZmEcQ",
      "t": "Einstein's Secret to Innovation",
      "d": 1154,
-     "ok": true
-    },
-    {
-     "id": "rchxEh4C3v4",
-     "t": "Predict The Future Like Steve Jobs!  #thinkingprocess #cognitiveprocess",
-     "d": 47,
-     "ok": true
-    },
-    {
-     "id": "wStNno8Vs_Q",
-     "t": "Why Imagination Matters #innovation #imagine #future",
-     "d": 40,
-     "ok": true
-    },
-    {
-     "id": "R9qOjuZe6Ao",
-     "t": "Exercise Your Imagination   #thinkingprocess #cognitiveprocess  #podcast",
-     "d": 45,
-     "ok": true
-    },
-    {
-     "id": "f4mjbsdVhVA",
-     "t": "Improve Your Imagination - How?  #thinkingprocess #cognitiveprocess",
-     "d": 33,
      "ok": true
     },
     {
@@ -1680,69 +1530,15 @@
      "ok": true
     },
     {
-     "id": "MLm0yoR4Z8U",
-     "t": "Imagination Is Your Superpower",
-     "d": 36,
-     "ok": true
-    },
-    {
-     "id": "YVwe2xUhQ-c",
-     "t": "Musk's First Principles Thinking Explained!",
-     "d": 42,
-     "ok": true
-    },
-    {
-     "id": "LDef7vH-f_8",
-     "t": "Elon Musk's Innovation of Car Interfaces",
-     "d": 58,
-     "ok": true
-    },
-    {
-     "id": "-odTG9MttRU",
-     "t": "Strip Away Assumptions!",
-     "d": 37,
-     "ok": true
-    },
-    {
      "id": "Nnvx9D-lECI",
      "t": "How I Landed My Dream Innovation Job (And You Can Too)",
      "d": 343,
      "ok": true
     },
     {
-     "id": "GpJBSa4M2bM",
-     "t": "Create Your Own Job Description! #innovation #career",
-     "d": 51,
-     "ok": true
-    },
-    {
-     "id": "zN1Z-AoCjuQ",
-     "t": "Ace Your Next Job Interview with Strategic Storytelling",
-     "d": 27,
-     "ok": true
-    },
-    {
-     "id": "dnKwREcWu8I",
-     "t": "Pitch Your Dream Job & Create Opportunities!",
-     "d": 62,
-     "ok": true
-    },
-    {
-     "id": "oqlZsu9yevY",
-     "t": "Stop Negative Job Descriptions NOW!",
-     "d": 21,
-     "ok": true
-    },
-    {
      "id": "upKcuIRmHzk",
      "t": "How to Build a Success Mindset | Science-Backed Success Training",
      "d": 867,
-     "ok": true
-    },
-    {
-     "id": "gPRK6glZr2Y",
-     "t": "Your Brain Is Lying To You! #success #mindset",
-     "d": 35,
      "ok": true
     },
     {
@@ -1758,75 +1554,15 @@
      "ok": true
     },
     {
-     "id": "J8TPlX9UijY",
-     "t": "How To Find Hidden Opportunities #innovation #mindset #explore",
-     "d": 39,
-     "ok": true
-    },
-    {
-     "id": "KW4l4021g48",
-     "t": "Killing Our Inner Creativity - Why We Need to Innovate #creative #why",
-     "d": 17,
-     "ok": true
-    },
-    {
-     "id": "ChuEjhe6af8",
-     "t": "Ask Better Questions Get Better Ideas! #question #ideageneration",
-     "d": 63,
-     "ok": true
-    },
-    {
      "id": "_erTIAPgvZc",
      "t": "How to Be a Professional Innovator",
      "d": 629,
      "ok": true
     },
     {
-     "id": "MPaFfgBFlZA",
-     "t": "Pro vs Amateur Innovation  Elevate Your Mindset",
-     "d": 57,
-     "ok": true
-    },
-    {
-     "id": "jqa7PyaCI5A",
-     "t": "Professional innovator?  #innovation #success #career",
-     "d": 88,
-     "ok": true
-    },
-    {
-     "id": "xCDOmmz5q_k",
-     "t": "Amateur Innovator - 3 Mistakes You're Making!",
-     "d": 53,
-     "ok": true
-    },
-    {
      "id": "9UyxcoO0z1s",
      "t": "🔬 The Experimenter Mindset: How to Learn From Every Failure",
      "d": 1240,
-     "ok": true
-    },
-    {
-     "id": "T0q-jewov1M",
-     "t": "Fail: The Prototype Catches Fire!",
-     "d": 88,
-     "ok": true
-    },
-    {
-     "id": "gNRQLqgfP14",
-     "t": "You're NOT a Failure! The Experiment Failed!",
-     "d": 58,
-     "ok": true
-    },
-    {
-     "id": "VKlELuiwYiw",
-     "t": "Turn Failures Into Success #innovation #success #fail",
-     "d": 83,
-     "ok": true
-    },
-    {
-     "id": "HOTazcMBE2U",
-     "t": "Boost Your Innovation  & Creativity Impact",
-     "d": 57,
      "ok": true
     },
     {
@@ -1842,39 +1578,9 @@
      "ok": true
     },
     {
-     "id": "lLy3VSEN3Mk",
-     "t": "15 Innovation Jobs WITHOUT a College Degree! #success #fails #jobsearch #successmindset",
-     "d": 32,
-     "ok": true
-    },
-    {
-     "id": "nVhJQrx4gEg",
-     "t": "Failures Make Better Innovators! #fail #success #jobs",
-     "d": 69,
-     "ok": true
-    },
-    {
      "id": "fhKNyQJKmFU",
      "t": "Groupthink - How it Kills Companies!",
      "d": 2532,
-     "ok": true
-    },
-    {
-     "id": "v1YKDR8vVMk",
-     "t": "Innovation Jobs  Ditch the Degree, Land the Dream! #jobs #innovation #success",
-     "d": 63,
-     "ok": true
-    },
-    {
-     "id": "9MXTaxovcsY",
-     "t": "3 Giants' Downfall  Avoid This Fatal Business Trap!",
-     "d": 74,
-     "ok": true
-    },
-    {
-     "id": "VJfnYhDWmNA",
-     "t": "Groupthink Warning Signs #groupthink #innovation #success #leadership",
-     "d": 62,
      "ok": true
     },
     {
@@ -1884,45 +1590,9 @@
      "ok": true
     },
     {
-     "id": "NW3NhrmnCE8",
-     "t": "When my power went out!",
-     "d": 29,
-     "ok": true
-    },
-    {
-     "id": "s0RKFNA0q6k",
-     "t": "Why Are You Afraid of Silence?  🤯",
-     "d": 43,
-     "ok": true
-    },
-    {
-     "id": "CFGJxiRtdec",
-     "t": "Why Influencers Are Actually Killing Your Creativity 🤯",
-     "d": 21,
-     "ok": true
-    },
-    {
      "id": "KCfggQWmblo",
      "t": "Google's Failed Innovation Strategy",
      "d": 1203,
-     "ok": true
-    },
-    {
-     "id": "GXPpIV47fsA",
-     "t": "Big Tech's SECRET Alliance Revealed 🔥 #partnership #innovation #success",
-     "d": 119,
-     "ok": true
-    },
-    {
-     "id": "j1xnXkz7VBs",
-     "t": "Tech Giants Wasted BILLIONS on These Projects 💸",
-     "d": 50,
-     "ok": true
-    },
-    {
-     "id": "_oaYPyW_VpU",
-     "t": "The New Way to Lead (Even Google Does It) 💡#leadership #google #secret #success",
-     "d": 19,
      "ok": true
     },
     {
@@ -1932,45 +1602,9 @@
      "ok": true
     },
     {
-     "id": "yjo6GTaLCGQ",
-     "t": "Boost Your Decision Making  - Find an Accountability Partner!",
-     "d": 31,
-     "ok": true
-    },
-    {
-     "id": "A1f5XYPmeII",
-     "t": "Pick Your Battles - 90-Second Rule for Decision-Making",
-     "d": 60,
-     "ok": true
-    },
-    {
-     "id": "JqJlB_FsFRk",
-     "t": "Speed Dating Your Decision 🕒  #creativegrowth #decision",
-     "d": 40,
-     "ok": true
-    },
-    {
-     "id": "t4cOoznvmqU",
-     "t": "🧠 Decision Fatigue: Draining Your Brain's Battery",
-     "d": 48,
-     "ok": true
-    },
-    {
      "id": "73pcZPOHLX8",
      "t": "Building My Innovation Studio - Part 2",
      "d": 1015,
-     "ok": true
-    },
-    {
-     "id": "YuZSIEk7PXM",
-     "t": "Don't Tell My Wife What I Had To Do To Get This In To My Innovation Studio #studio #innovation",
-     "d": 68,
-     "ok": true
-    },
-    {
-     "id": "5Yq5GNPsi7w",
-     "t": "From podcast studio to full INNOVATION space!",
-     "d": 100,
      "ok": true
     },
     {
@@ -1980,45 +1614,9 @@
      "ok": true
     },
     {
-     "id": "atyURmniiUE",
-     "t": "The Tesla Mind Hack That Will Change How You Solve Problems",
-     "d": 161,
-     "ok": true
-    },
-    {
-     "id": "5zN-Q9ZJJ_Q",
-     "t": "Tesla's Electricity Trick: See Solutions Others Miss (Brain Hack)",
-     "d": 86,
-     "ok": true
-    },
-    {
-     "id": "bzEnzV8MDR0",
-     "t": "Tesla's Secret Mental Hack: Solve Any Problem Without Touching a Tool",
-     "d": 79,
-     "ok": true
-    },
-    {
      "id": "q3lJL1ZpTQs",
      "t": "How To Think Like Thomas Edison: Turn Every Failure Into Innovation 🧠",
      "d": 1478,
-     "ok": true
-    },
-    {
-     "id": "ZFOJALhTIH0",
-     "t": "Edison’s Bold Vision  The Birth of Electric Light",
-     "d": 39,
-     "ok": true
-    },
-    {
-     "id": "kVZNTvFjKOQ",
-     "t": "Edison's Genius  The Science Behind the Light Bulb",
-     "d": 53,
-     "ok": true
-    },
-    {
-     "id": "q_IFbqVFFUk",
-     "t": "Edison's Innovation Approach  Rediscovered by Modern Innovators",
-     "d": 30,
      "ok": true
     },
     {
@@ -2028,63 +1626,15 @@
      "ok": true
     },
     {
-     "id": "Ln-1Q-dJjUM",
-     "t": "Edison vs Tesla Innovation Methods",
-     "d": 42,
-     "ok": true
-    },
-    {
-     "id": "EQUjrUn_34Y",
-     "t": "Jobs & Musk Cracked the Innovation Code Tesla & Edison Missed",
-     "d": 27,
-     "ok": true
-    },
-    {
-     "id": "vKXC04A08sw",
-     "t": "The $1.5 Million \"Joke\" That Created History's Greatest Rivalry",
-     "d": 58,
-     "ok": true
-    },
-    {
-     "id": "33dZ0aceE1A",
-     "t": "5 Hacks Elon & Jobs Stole From Tesla & Edison",
-     "d": 167,
-     "ok": true
-    },
-    {
-     "id": "BrUnbv2Q_lw",
-     "t": "Designing a Maker Space - my personal Innovation Studio",
-     "d": 57,
-     "ok": true
-    },
-    {
      "id": "L54POxSHZEI",
      "t": "Pay It Forward: How Three Words Created Podcasting's Longest-Running Show",
      "d": 920,
      "ok": true
     },
     {
-     "id": "C2mpzmyxRVw",
-     "t": "The 5-Second Advice My Mentor Gave That Changed EVERYTHING",
-     "d": 44,
-     "ok": true
-    },
-    {
-     "id": "oN-l_1d6Kto",
-     "t": "One for the History Books 🎙️",
-     "d": 53,
-     "ok": true
-    },
-    {
      "id": "pO_s0r6e3bs",
      "t": "6 Billion-Dollar Thinking Strategies Steve Jobs Used (That You Can Too)",
      "d": 2465,
-     "ok": true
-    },
-    {
-     "id": "2R1ddAaCASw",
-     "t": "Steve Jobs Reality Distortion Field #stevejobs #innovation  #businessdecisionmaking #apple",
-     "d": 22,
      "ok": true
     },
     {
@@ -2097,12 +1647,6 @@
      "id": "YvZMGcND72g",
      "t": "7 Genius Thinking Tools that Make You More Creative than ANY AI (Game-Changers)",
      "d": 1973,
-     "ok": true
-    },
-    {
-     "id": "cPk7jKqKjag",
-     "t": "Become a Thinking Tool Maker #maker #innovation #tools #tool",
-     "d": 139,
      "ok": true
     },
     {
@@ -2121,18 +1665,6 @@
      "id": "uUfOAFpLGtY",
      "t": "The Five Questions That Unlock Breakthrough Innovation #thinkingskills #creativethinking",
      "d": 2116,
-     "ok": true
-    },
-    {
-     "id": "5RqnVaPoB9s",
-     "t": "ONE Aircraft Made Southwest Airlines $22 BILLION (While Others FAILED)",
-     "d": 74,
-     "ok": true
-    },
-    {
-     "id": "pfTxJin6MYE",
-     "t": "How Elon Built ROCKETS for 90% LESS (First Principles SECRET)",
-     "d": 81,
      "ok": true
     },
     {
@@ -2160,18 +1692,6 @@
      "ok": true
     },
     {
-     "id": "2EmrjR1SX8c",
-     "t": "Why AI Always Fails at Creative Design (Until You Do This)",
-     "d": 69,
-     "ok": true
-    },
-    {
-     "id": "_xlyeSf5SlA",
-     "t": "This AI Prompting Mistake Is Killing Your Creativity",
-     "d": 89,
-     "ok": true
-    },
-    {
      "id": "UcGIUv_XTbU",
      "t": "Your Child's Creative Brain on AI: The Emergency Parents Don't See",
      "d": 1729,
@@ -2181,18 +1701,6 @@
      "id": "KLhzTq1ti7o",
      "t": "How HP Killed a $1.2 Billion Innovation in 49 Days",
      "d": 1789,
-     "ok": true
-    },
-    {
-     "id": "LqH-bMrNjOk",
-     "t": "How to Destroy $1 Billion Innovation in 60 Days (Companies Do This Daily)",
-     "d": 55,
-     "ok": true
-    },
-    {
-     "id": "S5V-4KBp3Oo",
-     "t": "6 Hidden Brain Traps That Destroy Smart Decisions (And How to Beat Them)",
-     "d": 108,
      "ok": true
     },
     {
@@ -2208,18 +1716,6 @@
      "ok": true
     },
     {
-     "id": "gLlgjONavJM",
-     "t": "Your Team Is Protecting You (And It’s Killing Your Business)",
-     "d": 100,
-     "ok": true
-    },
-    {
-     "id": "HU1b9oDx5jc",
-     "t": "Why Smart People Fall for False Information (And How to Stop) - Step 1",
-     "d": 61,
-     "ok": true
-    },
-    {
      "id": "QIvr72EhBBg",
      "t": "Improve Your Intuition with Practical Thinking Skills",
      "d": 1571,
@@ -2229,12 +1725,6 @@
      "id": "Fw2WDoJ1nSo",
      "t": "The Partnership Mistakes That Created Apple's $50 Billion Opportunity",
      "d": 1308,
-     "ok": true
-    },
-    {
-     "id": "SjqH6JqtntI",
-     "t": "Why Our ‘Perfect’ Smartwatch Partnership Failed (Hard Lesson Learned)",
-     "d": 109,
      "ok": true
     },
     {
@@ -2253,18 +1743,6 @@
      "id": "WiQEvqAkQQM",
      "t": "I Evaluated Over 30,000 Innovation Ideas at HP: Here's Why Most Failed",
      "d": 1223,
-     "ok": true
-    },
-    {
-     "id": "1XDBItL9Fj4",
-     "t": "How Dollar Shave Club Made $1 Billion By Doing Everything ‘Wrong’",
-     "d": 84,
-     "ok": true
-    },
-    {
-     "id": "xi1CIhtCgcA",
-     "t": "Why Your Best Ideas Get Rejected (It’s Not What You Think)",
-     "d": 81,
      "ok": true
     },
     {
@@ -2304,39 +1782,9 @@
      "ok": true
     },
     {
-     "id": "gkP2vG58S4k",
-     "t": "Nobody Knows How to Think Anymore!",
-     "d": 69,
-     "ok": true
-    },
-    {
-     "id": "9NxpwaB9jb0",
-     "t": "They Don’t Want You Thinking",
-     "d": 79,
-     "ok": true
-    },
-    {
-     "id": "U6Z2VBjOAj4",
-     "t": "We’re All Getting Dumber and Don’t Even Know It!",
-     "d": 80,
-     "ok": true
-    },
-    {
      "id": "fiznmk7NhZA",
      "t": "How to Improve Your Logical Reasoning Skills",
      "d": 1742,
-     "ok": true
-    },
-    {
-     "id": "-Gyj25gSgIQ",
-     "t": "You're Educated—So Why Can't You Think?",
-     "d": 65,
-     "ok": true
-    },
-    {
-     "id": "mxQhcdrF6vU",
-     "t": "Innovation Is Killing Innovation",
-     "d": 85,
      "ok": true
     },
     {
@@ -2346,33 +1794,9 @@
      "ok": true
     },
     {
-     "id": "yGmocXoJaZQ",
-     "t": "You’re Using the Wrong Type of Logic Right Now",
-     "d": 105,
-     "ok": true
-    },
-    {
-     "id": "JauExqDIzQ8",
-     "t": "That ‘Study’ You Shared? It’s False!",
-     "d": 56,
-     "ok": true
-    },
-    {
-     "id": "-HR7OFK8Imk",
-     "t": "This Makes You Immune to 90% of Manipulation",
-     "d": 91,
-     "ok": true
-    },
-    {
      "id": "X5kaelEdszg",
      "t": "How to Think Using Analogies",
      "d": 1600,
-     "ok": true
-    },
-    {
-     "id": "V66FIcbPqiQ",
-     "t": "The Person Who Controls The Analogy Controls Your Thinking",
-     "d": 82,
      "ok": true
     },
     {
@@ -2388,30 +1812,6 @@
      "ok": true
     },
     {
-     "id": "fV33wUpruiY",
-     "t": "Why Smart People Can’t Make Decisions Alone",
-     "d": 83,
-     "ok": true
-    },
-    {
-     "id": "qsycAZno2Bk",
-     "t": "Control the Analogies, Control Society",
-     "d": 61,
-     "ok": true
-    },
-    {
-     "id": "XNFJJFOzi78",
-     "t": "Stop Falling For Fake Comparisons",
-     "d": 133,
-     "ok": true
-    },
-    {
-     "id": "V784P4AejAA",
-     "t": "This One Word Destroys Your Credibility",
-     "d": 52,
-     "ok": true
-    },
-    {
      "id": "neWSDaryhTo",
      "t": "The Clock Is Screaming (and My Grandson Is Listening)",
      "d": 688,
@@ -2421,30 +1821,6 @@
      "id": "kN7nPTEwQwk",
      "t": "Numerical Thinking: How to Find the Truth When Numbers Lie ",
      "d": 977,
-     "ok": true
-    },
-    {
-     "id": "iIDsyh-E888",
-     "t": "Too Much Innovation is Killing Innovation",
-     "d": 72,
-     "ok": true
-    },
-    {
-     "id": "Fqd7AhehV9I",
-     "t": "They’re Counting On You Not Knowing This",
-     "d": 101,
-     "ok": true
-    },
-    {
-     "id": "LNaKjA2mpJc",
-     "t": "The Biggest Lie in Your Bathroom",
-     "d": 72,
-     "ok": true
-    },
-    {
-     "id": "Vg93u4g7jW0",
-     "t": "Hard Work Is the Wrong Answer",
-     "d": 131,
      "ok": true
     },
     {
@@ -2472,21 +1848,9 @@
      "ok": true
     },
     {
-     "id": "B7kq5FZgNRY",
-     "t": "4 Signs Your Brain Has Been Hijacked",
-     "d": 135,
-     "ok": true
-    },
-    {
      "id": "cWt2friLYDk",
      "t": "How to Stop Overthinking Your Decisions",
      "d": 826,
-     "ok": true
-    },
-    {
-     "id": "zHfz0RM9l18",
-     "t": "Stop Thinking. Decide.",
-     "d": 63,
      "ok": true
     },
     {
@@ -2541,12 +1905,6 @@
      "id": "FFWxcw-wWJk",
      "t": "Why Most Organizations Aren't Funding Innovation",
      "d": 1259,
-     "ok": true
-    },
-    {
-     "id": "4_6qu9QjlBg",
-     "t": "The AI Hardware Bet. Who wins?",
-     "d": 80,
      "ok": true
     },
     {
@@ -2622,24 +1980,6 @@
      "ok": true
     },
     {
-     "id": "-Cfi1kIHhPI",
-     "t": "More Choices Made People Buy 10x Less",
-     "d": 41,
-     "ok": true
-    },
-    {
-     "id": "btnrTEQf4m0",
-     "t": "Your Brain Rewrites What You Believed in That Meeting",
-     "d": 73,
-     "ok": true
-    },
-    {
-     "id": "JOB9Wd_-_QA",
-     "t": "The Two Letters Hiding a Billion-Dollar Problem",
-     "d": 49,
-     "ok": true
-    },
-    {
      "id": "FJsp7nx_qLs",
      "t": "How To Improve Your Analytical Thinking Skills",
      "d": 1610,
@@ -2652,93 +1992,9 @@
      "ok": true
     },
     {
-     "id": "q1ddPI5U8_4",
-     "t": "Your Silence Is Shrinking Your Options",
-     "d": 29,
-     "ok": true
-    },
-    {
-     "id": "z7cEekAupcY",
-     "t": "Why R&D’s Impact on Margin Is So Hard to Measure",
-     "d": 86,
-     "ok": true
-    },
-    {
-     "id": "dnsxi1mcd7A",
-     "t": "Why Your Best Analogy Falls Flat",
-     "d": 40,
-     "ok": true
-    },
-    {
-     "id": "ZBwLfGHS22s",
-     "t": "Steve Jobs Never Started With the Specs",
-     "d": 49,
-     "ok": true
-    },
-    {
-     "id": "ckpHejVHV-o",
-     "t": "The Most Reported Innovation Metric Measures Nothing",
-     "d": 60,
-     "ok": true
-    },
-    {
-     "id": "Kon4cH9x7OE",
-     "t": "Being Right All the Time Is a Warning Sign",
-     "d": 36,
-     "ok": true
-    },
-    {
-     "id": "hM6Sr8j7pQc",
-     "t": "What a Hospital Learned From a Ferrari Pit Crew",
-     "d": 75,
-     "ok": true
-    },
-    {
-     "id": "bF4MlZe86vI",
-     "t": "Your Brain Is Surrendering to AI",
-     "d": 20,
-     "ok": true
-    },
-    {
-     "id": "31kuCnEZzZw",
-     "t": "How Groupthink Silenced Boeing's Engineers",
-     "d": 32,
-     "ok": true
-    },
-    {
-     "id": "1wcjQt-z0iM",
-     "t": "Kids Who Create With AI Can't Create Without It",
-     "d": 15,
-     "ok": true
-    },
-    {
-     "id": "NncHrQtWTYk",
-     "t": "Breakthroughs Don't Solve Existing Problems",
-     "d": 37,
-     "ok": true
-    },
-    {
      "id": "SZSRrD1asck",
      "t": "Succession Plan  - Why I Cried on Stage as a CEO",
      "d": 812,
-     "ok": true
-    },
-    {
-     "id": "MMA_xVKXKCE",
-     "t": "AI Is Measurably Shrinking Our Creativity",
-     "d": 54,
-     "ok": true
-    },
-    {
-     "id": "f8kceZ_rHL4",
-     "t": "AI Is Stealing the Struggle Kids Need",
-     "d": 47,
-     "ok": true
-    },
-    {
-     "id": "-r-qjt8G0Tk",
-     "t": "The Best Ideas Look Like the Worst Ones",
-     "d": 21,
      "ok": true
     },
     {
@@ -2748,153 +2004,9 @@
      "ok": true
     },
     {
-     "id": "TNokjsh0wkE",
-     "t": "Great Decision Makers Control the Conditions",
-     "d": 26,
-     "ok": true
-    },
-    {
-     "id": "V2d-U2YGifU",
-     "t": "Outsourcing Your Thinking to AI Weakens Your Creativity",
-     "d": 65,
-     "ok": true
-    },
-    {
-     "id": "Fy74yidd5Rw",
-     "t": "Your Child's Brain Is Still Under Construction",
-     "d": 75,
-     "ok": true
-    },
-    {
-     "id": "hzlLDdu6wLg",
-     "t": "Most of Your Urgency Is Manufactured",
-     "d": 17,
-     "ok": true
-    },
-    {
-     "id": "KqY2UhILLCw",
-     "t": "Your Decision Quality Changes Throughout the Day",
-     "d": 23,
-     "ok": true
-    },
-    {
-     "id": "ZJJ6xnq_dIM",
-     "t": "There Are 12 Definitions of R&D and No Agreement",
-     "d": 46,
-     "ok": true
-    },
-    {
-     "id": "A3DC7pjZUDM",
-     "t": "The Homework Mirage Parents Can't See",
-     "d": 73,
-     "ok": true
-    },
-    {
-     "id": "soPUL-XnX9M",
-     "t": "A Fake Deadline Changes How You Decide",
-     "d": 44,
-     "ok": true
-    },
-    {
-     "id": "v3tm68sffVk",
-     "t": "One Unusual Idea Can Break a Creative Block",
-     "d": 89,
-     "ok": true
-    },
-    {
-     "id": "6hCeQKMJV_E",
-     "t": "R&D Spending Can Hide Cuts to Research",
-     "d": 39,
-     "ok": true
-    },
-    {
-     "id": "7tkAR4qqcFk",
-     "t": "Google Looked Unprofessional. That Was the Point.",
-     "d": 57,
-     "ok": true
-    },
-    {
-     "id": "TtpwU3Mgsnc",
-     "t": "Your Brain Stops Checking When an Expert Talks",
-     "d": 45,
-     "ok": true
-    },
-    {
      "id": "-ScBIymekZo",
      "t": "How to Improve Your Problem Solving Skills",
      "d": 1528,
-     "ok": true
-    },
-    {
-     "id": "XW6yFhLyHuI",
-     "t": "First Principles Thinking Is Widely Misunderstood",
-     "d": 45,
-     "ok": true
-    },
-    {
-     "id": "Qai3BYPp99I",
-     "t": "Your Advisers Have a Stake in Your Decision",
-     "d": 40,
-     "ok": true
-    },
-    {
-     "id": "XkqPINfg45s",
-     "t": "Research and Development Do Different Jobs",
-     "d": 33,
-     "ok": true
-    },
-    {
-     "id": "D24r-YsLKlY",
-     "t": "Every Expert Works Inside an Incentive Structure",
-     "d": 66,
-     "ok": true
-    },
-    {
-     "id": "krv9iT1iZrc",
-     "t": "Good New Ideas Often Feel Strange at First",
-     "d": 44,
-     "ok": true
-    },
-    {
-     "id": "q2ZdWrXW-Wc",
-     "t": "Write Down Where You Stand Before the Meeting",
-     "d": 62,
-     "ok": true
-    },
-    {
-     "id": "g3UKklbyEIY",
-     "t": "If You Know the Outcome, It Isn't Research",
-     "d": 19,
-     "ok": true
-    },
-    {
-     "id": "WoGBAbYUZfo",
-     "t": "Ask Experts When Their Advice Fails",
-     "d": 30,
-     "ok": true
-    },
-    {
-     "id": "tg0_gB7R9q8",
-     "t": "Not Every Constraint Is an Assumption",
-     "d": 21,
-     "ok": true
-    },
-    {
-     "id": "34IJevEKqjU",
-     "t": "The Amazon Deal That Looked Great for Toys R Us",
-     "d": 40,
-     "ok": true
-    },
-    {
-     "id": "-GVhSRY5pIk",
-     "t": "Most Weak Signals You Collect Predict Nothing",
-     "d": 18,
-     "ok": true
-    },
-    {
-     "id": "eG6vlsxQAfs",
-     "t": "Ask Where Expert Advice Has Actually Worked",
-     "d": 49,
      "ok": true
     },
     {
@@ -2902,33 +2014,9 @@
      "t": "5 Logical Reasoning Mistakes That Kill Good Ideas",
      "d": 1251,
      "ok": true
-    },
-    {
-     "id": "it5CwALCDOQ",
-     "t": "Your Brain Answers Before You Decide To",
-     "d": 40,
-     "ok": true
-    },
-    {
-     "id": "nhwSUgzlj-I",
-     "t": "Keep Thinking After the First Result",
-     "d": 29,
-     "ok": true
-    },
-    {
-     "id": "Q0LO2fWSn0A",
-     "t": "A Weak Signal and a Fad Can Look the Same",
-     "d": 64,
-     "ok": true
-    },
-    {
-     "id": "lH4XjwYfvgE",
-     "t": "Constant Skepticism Can Stop Your Thinking Too",
-     "d": 23,
-     "ok": true
     }
    ],
-   "fetched": "2026-12-16T16:06:29.264Z",
+   "fetched": "2026-12-17T11:46:57.385Z",
    "extra": [
     {
      "id": "F3EILxCkm4U",
@@ -3454,7 +2542,7 @@
      "ok": true
     }
    ],
-   "fetched": "2026-12-16T16:06:30.684Z"
+   "fetched": "2026-12-17T11:46:58.496Z"
   }
  }
 }
